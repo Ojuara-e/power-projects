@@ -1,0 +1,4 @@
+// Modelo de Script para tornar a tabela colunar em uma tabela registro
+
+= Table.UnpivotOtherColumns(#"Tipo Alterado1", {"Tipo", "Componente"}, "Data", "Valor")
+
