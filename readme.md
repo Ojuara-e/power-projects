@@ -211,6 +211,8 @@ Analista de Sistemas de Dados|Desenvolvedor de Software
 Interessado em **Data Analytics, Business Intelligence e Engenharia de Dados**
 ---
 
+
+
 # 📊 Power BI Portfolio Projects - English Version
 
 This repository contains a collection of **dashboards developed in Power BI**, focused on data analysis across different business areas.
